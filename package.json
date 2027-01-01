@@ -47,7 +47,7 @@
     "picocolors": "^1.1.1",
     "shelljs": "^0.10.0",
     "simple-git": "^3.36.0",
-    "toml": "^4.1.1"
+    "toml": "^5.0.1"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^8.2.0",
