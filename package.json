@@ -46,7 +46,7 @@
     "js-yaml": "^4.1.1",
     "picocolors": "^1.1.1",
     "shelljs": "^0.10.0",
-    "simple-git": "^3.36.0",
+    "simple-git": "^4.3.0",
     "toml": "^4.1.1"
   },
   "devDependencies": {
