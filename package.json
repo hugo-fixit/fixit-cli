@@ -50,7 +50,7 @@
     "toml": "^4.1.1"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^8.2.0",
+    "@antfu/eslint-config": "^11.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^25.6.2",
     "@types/shelljs": "^0.10.0",
